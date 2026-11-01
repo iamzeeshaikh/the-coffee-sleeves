@@ -1,11 +1,14 @@
 import raw from '../data/page-extras.json';
 import faqsExtra from '../data/faqs-extra.json';
 import { UNIT_PRICE_DISPLAY } from './schema';
+import { UNIT_LINE } from './order';
 
 /**
  * Metadata, sections and FAQs for the shop, category and company pages.
  * `{price}` in the copy becomes the site-wide entry price here, once, so the
  * visible text and the FAQPage schema carry the same figure as the Offer.
+ * `{unit}` becomes the per-sleeve entry price ("$0.30 per sleeve"): listing pages
+ * show that instead of the pack total (owner 2026-11-01).
  */
 export type PageExtra = {
   metaTitle: string;
@@ -16,7 +19,7 @@ export type PageExtra = {
 };
 
 const withPrice = <T>(value: T): T =>
-  JSON.parse(JSON.stringify(value).replaceAll('{price}', UNIT_PRICE_DISPLAY));
+  JSON.parse(JSON.stringify(value).replaceAll('{price}', UNIT_PRICE_DISPLAY).replaceAll('{unit}', UNIT_LINE));
 
 const more: Record<string, PageExtra['faqs']> = withPrice(faqsExtra);
 

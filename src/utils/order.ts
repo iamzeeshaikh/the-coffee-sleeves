@@ -14,6 +14,8 @@ export const PACK_PRICE_TEXT = PACK_PRICE.toFixed(2);
 export const PACK_LINE = `${money(PACK_PRICE)} for ${PACK_QTY} sleeves`;
 /** Per-sleeve entry price shown on product pages instead of a pack total (owner 2026-11-01). */
 export const UNIT_PRICE = money(PACK_PRICE / PACK_QTY);
+/** "$0.30 per sleeve": the `{unit}` token in page copy (listing pages, owner 2026-11-01). */
+export const UNIT_LINE = `${UNIT_PRICE} per sleeve`;
 export const UNIT_FROM_LINE = `Starting from ${UNIT_PRICE} per sleeve`;
 
 /** Orders ship to the US only, free (owner 2026-10-02; US-only confirmed 2026-10-31). */

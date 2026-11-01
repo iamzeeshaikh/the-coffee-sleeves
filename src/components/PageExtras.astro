@@ -1,5 +1,6 @@
 ---
 import { UNIT_PRICE_DISPLAY } from '../utils/schema';
+import { UNIT_LINE } from '../utils/order';
 
 /**
  * Page-specific sections and FAQs for the shop, category and company pages,
@@ -22,7 +23,7 @@ const { extra, id } = Astro.props;
 const esc = (s: string) =>
   s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
 const rich = (s: string) =>
-  esc(s.replaceAll('{price}', UNIT_PRICE_DISPLAY)).replace(
+  esc(s.replaceAll('{price}', UNIT_PRICE_DISPLAY).replaceAll('{unit}', UNIT_LINE)).replace(
     /\[([^\]]+)\]\((\/[^)\s]*)\)/g,
     '<a href="$2">$1</a>',
   );

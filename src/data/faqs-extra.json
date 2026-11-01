@@ -1,6 +1,6 @@
 {
   "shop": [
-    {"q": "Are the prices shown on shop listings final?", "a": "Yes. Every standard printed design is {price}, with free shipping in the US, and that is the total you see at checkout. Only runs above 5,000 sleeves, or special finishes such as embossing or a custom die cut, are priced on a free quote before you approve anything."},
+    {"q": "Are the prices shown on shop listings final?", "a": "Yes. Every standard printed design starts from {unit}, with free shipping in the US, and the checkout shows your total before you place the order. Only runs above 5,000 sleeves, or special finishes such as embossing or a custom die cut, are priced on a free quote before you approve anything."},
     {"q": "What happens after I find a sleeve I like in the shop?", "a": "Open the sleeve, choose how many packs of 100 you need and place your order at checkout. Our designers prepare the artwork, you approve a free digital proof and pay the PayPal or bank transfer invoice, and production takes 7-10 business days after approval."},
     {"q": "Which sleeves in the shop suit very hot drinks or long walks?", "a": "Corrugated sleeves. Their fluted layer traps air between the cup and the hand, which slows heat more than a flat sleeve and gives a firmer grip on wet cups. They suit drive-thru, delivery and customers who carry drinks a long way from the counter."}
   ],
@@ -32,11 +32,11 @@
     {"q": "Which guide explains why sleeves keep hands comfortable?", "a": "Our heat protection guide explains how a sleeve uses trapped air, corrugation and board thickness to slow heat reaching the hand. It also covers grip, fit on tapered cups and why a sleeve costs less than putting one cup inside another."},
     {"q": "Can the sizing guide help me measure my own cups?", "a": "Yes. It shows how to record the top diameter, bottom diameter and height of each cup, then run a simple slide test with filled cups. Those numbers become an ordering sheet you can send with your quote request."},
     {"q": "Do the guides link to sleeves I can actually order?", "a": "Yes. Each guide links to the product pages that match its advice, such as 8oz cup sleeves in the sizing guide or corrugated sleeves in the heat guide, so you can move from reading straight to comparing real options."},
-    {"q": "Can your team apply a guide to my own cups and drinks?", "a": "Yes. Order any sleeve from its product page at {price}, and add notes from the guides you have read. For runs over 5,000 sleeves, send your quantity, material and cup size through the quote form and we reply within 24 hours. Design help is free with every order."}
+    {"q": "Can your team apply a guide to my own cups and drinks?", "a": "Yes. Order any sleeve from its product page, starting from {unit}, and add notes from the guides you have read. For runs over 5,000 sleeves, send your quantity, material and cup size through the quote form and we reply within 24 hours. Design help is free with every order."}
   ],
   "cup-sleeves": [
     {"q": "What shapes and details can custom cup sleeves have?", "a": "Custom cup sleeves come in wrap-around, die-cut and locked shapes. You can add finger notches, locking tabs or cut windows, and each sleeve can be made in the taper, height and thickness that matches the cups you already use."},
-    {"q": "What quantity range can a wholesale cup sleeve order cover?", "a": "Orders start at one pack of 100 sleeves and go up in packs of 100 to 5,000 sleeves, all at {price}, straight from the product page. That range suits a single trial or event as well as months of supply for a chain. Runs over 5,000 sleeves are priced on a quote."},
+    {"q": "What quantity range can a wholesale cup sleeve order cover?", "a": "Orders start at one pack of 100 sleeves and go up in packs of 100 to 5,000 sleeves, all starting from {unit}, straight from the product page. That range suits a single trial or event as well as months of supply for a chain. Runs over 5,000 sleeves are priced on a quote."},
     {"q": "Does ordering cups, lids and sleeves together make reorders easier?", "a": "Yes. One order covers the cup, the lid and the sleeve, so sizes stay consistent and you do not have to match parts from different suppliers. When you restock, the whole setup is reordered in one step instead of three."}
   ],
   "sleeve-materials": [

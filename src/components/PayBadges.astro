@@ -1,0 +1,41 @@
+---
+// Payment and trust badge row: product order box (OrderBox) and, compact, the homepage
+// CTA band (owner 2026-11-01). Card logos appear ONLY with "Pay by card through PayPal"
+// (PayPal invoices accept cards); the site takes no cards directly.
+const { compact = false } = Astro.props as { compact?: boolean };
+---
+<div class={`tcs-ob-badges${compact ? ' tcs-ob-badges--compact' : ''}`}>
+  <span class="tcs-ob-badge tcs-ob-paypal">
+    <img src="/badges/paypal.svg" alt="" width="20" height="20" loading="lazy" decoding="async" />
+    <span>We accept <b>PayPal</b></span>
+  </span>
+  <span class="tcs-ob-badge tcs-ob-cards">
+    <span class="tcs-ob-logos">
+      <img src="/badges/visa.svg" alt="Visa" width="40" height="25" loading="lazy" decoding="async" />
+      <img src="/badges/mastercard.svg" alt="Mastercard" width="40" height="25" loading="lazy" decoding="async" />
+      <img src="/badges/amex.svg" alt="American Express" width="40" height="25" loading="lazy" decoding="async" />
+      <img src="/badges/discover.svg" alt="Discover" width="40" height="25" loading="lazy" decoding="async" />
+    </span>
+    <span>Pay by card through PayPal</span>
+  </span>
+  <span class="tcs-ob-seals">
+    <span class="tcs-ob-seal">
+      <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8zM14 3v5h5M9 14.5l2 2 4-4"/></svg>
+      Free digital proof
+    </span>
+    <span class="tcs-ob-seal">
+      <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M2 6h11v10H2zM13 9h4l4 4v3h-8M6.5 19a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3zM17.5 19a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3z"/></svg>
+      Free US shipping
+    </span>
+  </span>
+</div>
+<style>
+  .tcs-ob-badges { display: grid; gap: 8px; padding-top: 12px; border-top: 1px solid #f0e5da; font-size: 0.82rem; color: #4a3426; }
+  .tcs-ob-badge { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+  .tcs-ob-paypal b { color: #003087; }
+  .tcs-ob-logos { display: inline-flex; gap: 4px; }
+  .tcs-ob-logos img { display: block; width: 40px; height: 25px; }
+  .tcs-ob-seals { display: flex; gap: 8px; flex-wrap: wrap; }
+  .tcs-ob-seal { display: inline-flex; align-items: center; gap: 6px; padding: 5px 10px; border: 1px solid #cfe3d3; border-radius: 6px; background: #f3faf4; color: #2f7a3d; font-weight: 600; }
+  .tcs-ob-badges--compact { display: inline-flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 8px 14px; margin-top: 4px; padding: 10px 16px; border: 0; border-radius: 12px; background: #fff; text-align: left; }
+</style>
