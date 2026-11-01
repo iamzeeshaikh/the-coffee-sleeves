@@ -1,6 +1,7 @@
 ---
 // Instant Quote sidebar form — reproduction of the Elementor "Instant Quote" form
 // (dark fields #2A1C19, 19px radius, #7E4A25 submit) posting to /api/quote.
+import PayBadges from '../PayBadges.astro';
 interface Props {
   productName: string;
 }
@@ -33,8 +34,7 @@ const { productName } = Astro.props;
 
   <div class="tcs-quote-badges">
     <img src="/images/secure-icons.png" alt="Secure payment badges" width="220" height="76" loading="lazy" decoding="async" />
-    <img src="/images/payments.png" alt="Accepted payment methods including Visa, Mastercard, American Express, Apple Pay and Google Pay" width="220" height="76" loading="lazy" decoding="async" />
-    <img src="/images/payment-image.jpeg" alt="PayPal and card payments accepted over SSL secured connection" width="220" height="76" loading="lazy" decoding="async" />
+    <PayBadges compact />
   </div>
 </aside>
 
