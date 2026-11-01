@@ -27,7 +27,7 @@ Fiber sourcing is the claim customers check first and suppliers document most ea
 
 Sleeve board takes recycled content gracefully, better than most food packaging. The sleeve never touches the drink itself, so recycled fiber faces no food contact barrier in standard use.
 
-High recycled percentages are both common and affordable across the sleeve category. Standard [cardboard coffee sleeve stock](/product/cardboard-coffee-sleeves/) typically runs on majority-recycled fiber as its baseline. The visible flecks and natural tone variation of recycled board have become part of the eco look customers read instantly. Ask your suppliers for the stated recycled percentage in writing. That specific number, printed small on the sleeve, does more quiet persuasion than any logo.
+High recycled percentages are both common and affordable across the sleeve category. Standard [cardboard coffee sleeve stock](/product/cardboard-coffee-sleeves/) typically runs on majority-recycled fiber as its baseline. The visible flecks and natural tone variation of recycled board have become part of the eco look customers read instantly. Ask your suppliers for the stated recycled percentage by email. That specific number, printed small on the sleeve, does more quiet persuasion than any logo.
 
 ## Recyclability in practice
 
@@ -79,7 +79,7 @@ Paperwork turns a marketing position into a defensible one. Six questions collec
 
 The buying conversation settles most of this in minutes. Ask directly and expect specific answers.
 
-1. What recycled percentage does this exact board carry, stated in writing.
+1. What recycled percentage does this exact board carry, stated on a spec sheet.
 2. Which specific inks and coatings does the quoted sleeve actually use.
 3. Does anything on this sleeve block ordinary curbside paper recycling.
 4. Can you provide the supporting documentation behind each printed claim.
