@@ -14,7 +14,7 @@ export function GET() {
     return `  <item>
     <g:id>TCS-${p.id}</g:id>
     <title>${x(`${p.name} - ${PACK_QTY} Custom Printed Sleeves`)}</title>
-    <description>${x(`${desc} Sold in runs of ${PACK_QTY} sleeves, printed with your artwork after a free digital proof.`)}</description>
+    <description>${x(`${desc} Minimum order ${PACK_QTY} sleeves, printed with your artwork after a free digital proof.`)}</description>
     <link>${site.url}/product/${x(p.slug)}/</link>${img ? `\n    <g:image_link>${x(site.url + img.src)}</g:image_link>` : ''}${extra}
     <g:availability>in_stock</g:availability>
     <g:condition>new</g:condition>
@@ -33,7 +33,7 @@ export function GET() {
 <channel>
   <title>${x(site.name)}</title>
   <link>${site.url}/</link>
-  <description>Custom printed cup sleeves, sold in runs of ${PACK_QTY}.</description>
+  <description>Custom printed cup sleeves, minimum order ${PACK_QTY}.</description>
 ${items}
 </channel>
 </rss>

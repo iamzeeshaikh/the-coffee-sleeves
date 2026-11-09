@@ -2,7 +2,7 @@
   "shop": {
     "metaTitle": "Shop Cup Sleeves by Size, Material and Use | Full Range",
     "metaDescription": "Shop cup sleeves in one place: kraft, corrugated, white, black, printed and seasonal styles for 8 oz to 20 oz cups. Orders from 100 pieces, free design help.",
-    "blurb": "Every cup sleeve we make is listed on this page, from plain kraft and corrugated wraps to fully printed, branded and seasonal designs. Use the grid to compare sleeves by cup size, material and how you plan to use them, then order the one that suits your counter in packs of 100. Every sleeve can carry your logo, orders start at 100 pieces, design help is free, and standard production takes 7-10 business days after you approve your proof.",
+    "blurb": "Every cup sleeve we make is listed on this page, from plain kraft and corrugated wraps to fully printed, branded and seasonal designs. Use the grid to compare sleeves by cup size, material and how you plan to use them, then order the one that suits your counter, from a minimum order of 100. Every sleeve can carry your logo, orders start at 100 pieces, design help is free, and standard production takes 7-10 business days after you approve your proof.",
     "sections": [
       {
         "title": "Browse the Range by Cup Size",
@@ -30,13 +30,13 @@
       },
       {
         "title": "From Browsing to a Printed Order",
-        "body": "Every printed design starts from {unit}, with free shipping in the US. Order straight from the product page in packs of 100, up to 5,000 sleeves. For larger runs or special finishes, ask for a free quote; our team replies within 24 hours. Design help is included with every order, with up to 3 free revisions, and you approve a digital proof before anything is printed. Production takes 7-10 business days after approval, and US delivery takes 3-7 business days. Once your sleeves ship, you receive a tracking number by email. When you have found the sleeve you want, order it from its page, or [request a free quote](/get-quote/) for runs over 5,000 sleeves with the quantity, material and cup size."
+        "body": "Every printed design starts from {unit}, with free shipping in the US. Order straight from the product page from a minimum order of 100 up to 5,000 sleeves. For larger runs or special finishes, ask for a free quote; our team replies within 24 hours. Design help is included with every order, with up to 3 free revisions, and you approve a digital proof before anything is printed. Production takes 7-10 business days after approval, and US delivery takes 3-7 business days. Once your sleeves ship, you receive a tracking number by email. When you have found the sleeve you want, order it from its page, or [request a free quote](/get-quote/) for runs over 5,000 sleeves with the quantity, material and cup size."
       }
     ],
     "faqs": [
       {
         "q": "How do I order from the shop?",
-        "a": "Open any sleeve, choose how many runs of 100 you need and place the order: every design starts from {unit} with free US shipping. We email a free digital proof, and you pay by PayPal or bank transfer invoice once you approve it."
+        "a": "Open any sleeve, choose how many sleeves you need (minimum order 100) and place the order: every design starts from {unit} with free US shipping. We email a free digital proof, and you pay by PayPal or bank transfer invoice once you approve it."
       },
       {
         "q": "How do I choose between two similar sleeves in the grid?",
@@ -247,7 +247,7 @@
         "a": "Disposable sleeves are made for a single drink and are quick to apply at busy counters. Reusable sleeves use thicker or layered board, with an optional water-resistant coating, so they hold shape and grip over repeated use."
       },
       {
-        "q": "Can I order a small run for a single event?",
+        "q": "Can I order 100 sleeves for a single event?",
         "a": "Yes. Printed sleeve orders start at 100 pieces, which suits a single event, a pop-up or a short menu trial."
       },
       {
@@ -259,11 +259,11 @@
   "cup-sleeves": {
     "metaTitle": "Cup Sleeves Wholesale: Custom Printed for 8 oz to 20 oz Cups",
     "metaDescription": "Buy cup sleeves wholesale for 8 oz to 20 oz hot cups: custom printed, white, branded and seasonal sleeves, plus cups with lids. From 100 pieces, free design.",
-    "blurb": "Cup sleeves are paperboard wraps that slide onto hot cups to protect hands and give your brand a printed panel, and this group covers our full wholesale range. It includes custom and branded cup sleeves, white sleeves for sharp color, 8oz sleeves for short drinks, sleeves for any hot drink, Christmas designs, and complete cups with sleeves and lids. Every design starts from {unit}, ordered in packs of 100 up to 5,000 sleeves, with free US shipping.",
+    "blurb": "Cup sleeves are paperboard wraps that slide onto hot cups to protect hands and give your brand a printed panel, and this group covers our full wholesale range. It includes custom and branded cup sleeves, white sleeves for sharp color, 8oz sleeves for short drinks, sleeves for any hot drink, Christmas designs, and complete cups with sleeves and lids. Every design starts from {unit}, with a minimum order of 100 and up to 5,000 sleeves, with free US shipping.",
     "sections": [
       {
         "title": "Wholesale Pricing and Quantities",
-        "body": "Cup sleeves wholesale pricing is one clear figure: every design starts from {unit}, with free shipping in the US, and you can order it straight from the product page. Orders start at 100 pieces and go up in runs of 100, so cafes, chains and event teams can order for a single trial or for months of supply. For runs above 5,000 units or special finishes, [request a wholesale quote](/get-quote/) and our team replies within 24 hours.",
+        "body": "Cup sleeves wholesale pricing is one clear figure: every design starts from {unit}, with free shipping in the US, and you can order it straight from the product page. The minimum order (MOQ) is 100 sleeves, going up in steps of 100, so cafes, chains and event teams can order for a single trial or for months of supply. For runs above 5,000 units or special finishes, [request a wholesale quote](/get-quote/) and our team replies within 24 hours.",
         "bullets": [
           "Orders from 100 pieces",
           "Lower per-sleeve cost on larger runs",
@@ -293,7 +293,7 @@
     "faqs": [
       {
         "q": "What does a wholesale cup sleeve cost?",
-        "a": "Every design starts from {unit}, with free US shipping, ordered in runs of 100 from the product page. For very large runs or special finishes, request a free quote."
+        "a": "Every design starts from {unit}, with free US shipping, minimum order 100 sleeves, ordered from the product page. For very large runs or special finishes, request a free quote."
       },
       {
         "q": "What details do you need for a wholesale quote?",
@@ -438,7 +438,7 @@
       },
       {
         "title": "How Your Price Is Worked Out",
-        "body": "Every standard design is {price}, with free US shipping, and you can order up to 5,000 sleeves from the product page. A quote is only needed for runs over 5,000 sleeves or for specialty finishes and custom die cuts, and it depends on sleeve size, material, printing and quantity. Your quote lists every charge clearly before you approve it."
+        "body": "Every standard design is starting from {unit}, with free US shipping, and you can order up to 5,000 sleeves from the product page. A quote is only needed for runs over 5,000 sleeves or for specialty finishes and custom die cuts, and it depends on sleeve size, material, printing and quantity. Your quote lists every charge clearly before you approve it."
       }
     ],
     "faqs": [
