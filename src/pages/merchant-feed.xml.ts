@@ -1,7 +1,9 @@
 // Google Merchant feed from the same catalogue and price as the pages: one item per
-// sleeve design = one run of 100 sleeves (src/utils/order.ts).
+// sleeve design, priced per sleeve with MOQ 100 (src/utils/order.ts; owner 2026-11-09:
+// Google sees the per-unit starting price, never the pack total).
 import { products, localImage, site } from '../utils/site';
-import { PACK_PRICE_TEXT, PACK_QTY } from '../utils/order';
+import { PACK_QTY } from '../utils/order';
+import { UNIT_PRICE } from '../utils/schema';
 
 const x = (s: unknown) => String(s ?? '').replace(/[<>&'"]/g, (c) => ({ '<': '&lt;', '>': '&gt;', '&': '&amp;', "'": '&apos;', '"': '&quot;' })[c]!);
 const text = (html: string) => String(html || '').replace(/<[^>]+>/g, ' ').replace(/&nbsp;|&#160;/g, ' ').replace(/&amp;/g, '&').replace(/\s+/g, ' ').trim();
@@ -13,13 +15,12 @@ export function GET() {
     const desc = (text(p.shortDescription) || text(p.description) || p.metaDescription).slice(0, 4800);
     return `  <item>
     <g:id>TCS-${p.id}</g:id>
-    <title>${x(`${p.name} - ${PACK_QTY} Custom Printed Sleeves`)}</title>
-    <description>${x(`${desc} Minimum order ${PACK_QTY} sleeves, printed with your artwork after a free digital proof.`)}</description>
+    <title>${x(`${p.name} - Custom Printed Sleeves`)}</title>
+    <description>${x(`${desc} Minimum order (MOQ) ${PACK_QTY} sleeves, starting from $${UNIT_PRICE} per sleeve, printed with your artwork after a free digital proof.`)}</description>
     <link>${site.url}/product/${x(p.slug)}/</link>${img ? `\n    <g:image_link>${x(site.url + img.src)}</g:image_link>` : ''}${extra}
     <g:availability>in_stock</g:availability>
     <g:condition>new</g:condition>
-    <g:price>${PACK_PRICE_TEXT} USD</g:price>
-    <g:multipack>${PACK_QTY}</g:multipack>
+    <g:price>${UNIT_PRICE} USD</g:price>
     <g:brand>${x(site.name)}</g:brand>
     <g:identifier_exists>no</g:identifier_exists>
     <g:product_type>${x(p.categories.join(' > ') || 'Cup Sleeves')}</g:product_type>

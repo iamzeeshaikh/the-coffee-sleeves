@@ -8,10 +8,10 @@ import { PACK_QTY, PACK_PRICE, MAX_PACKS, PAYMENT_METHODS, SHIP_COUNTRIES, money
 const catalog = Object.fromEntries(products.map((p) => [p.slug, { t: p.name, i: p.images[0] ? localImage(p.images[0].url)?.src ?? '' : '' }]));
 const cfg = { catalog, pack: PACK_PRICE, qty: PACK_QTY, max: MAX_PACKS };
 ---
-<BaseLayout title="Checkout - The Coffee Sleeves" description={`Place your custom cup sleeve order: ${PACK_QTY} sleeves for ${money(PACK_PRICE)} with free US shipping, paid by PayPal or bank transfer invoice after a free proof.`} path="/checkout/" offsetHeader={true} noindex={true}>
+<BaseLayout title="Checkout - The Coffee Sleeves" description={`Place your custom cup sleeve order, minimum order (MOQ) ${PACK_QTY} sleeves, with free US shipping, paid by PayPal or bank transfer invoice after a free proof.`} path="/checkout/" offsetHeader={true} noindex={true}>
   <section class="tcs-co">
     <h1>Checkout</h1>
-    <p class="tcs-co-lede">{PACK_QTY} sleeves for {money(PACK_PRICE)} on every design, with free shipping in the US. We email a free digital proof first; nothing is printed or charged before you approve it.</p>
+    <p class="tcs-co-lede">Minimum order (MOQ) {PACK_QTY} sleeves, starting from {money(PACK_PRICE / PACK_QTY)} per sleeve on every design, with free shipping in the US. We email a free digital proof first; nothing is printed or charged before you approve it.</p>
     <form id="tcs-co-form" novalidate>
       <div class="tcs-co-grid">
         <div>
