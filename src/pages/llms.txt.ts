@@ -12,7 +12,7 @@ export const GET: APIRoute = () => {
   const body = [
     `# ${site.name}`,
     '',
-    '> Custom printed coffee cup sleeves in kraft, cardboard, paper and corrugated board for cafes, roasters, events and brands. Starting from $0.30 per sleeve ordered online, minimum order (MOQ) 100 sleeves (up to 5,000 sleeves), free design help and a free digital proof, free shipping within the United States only, paid by PayPal or bank transfer invoice after proof approval. Runs over 5,000 sleeves or special finishes are quoted.',
+    '> Custom printed coffee cup sleeves in kraft, cardboard, paper and corrugated board for cafes, roasters, events and brands. Fixed price of $30.00 per 100 sleeves ordered online (up to 5,000 sleeves), free design help and a free digital proof, free shipping within the United States only, paid by PayPal or bank transfer invoice after proof approval. Runs over 5,000 sleeves or special finishes are quoted.',
     '',
     `Phone ${site.phone} (Monday to Friday, 9am to 6pm EST). Email ${site.email}. Address ${site.address.street}, ${site.address.city}, ${site.address.region} ${site.address.zip}, United States. Production 7-10 business days after proof approval; US delivery 3-7 business days. Returns: defective, damaged or misprinted sleeves reported within 14 days of delivery are replaced or refunded; no change-of-mind returns.`,
     '',

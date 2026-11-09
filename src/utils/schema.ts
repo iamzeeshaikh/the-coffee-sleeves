@@ -17,7 +17,7 @@ import legacyRatings from '../data/legacy-ratings.json';
 const LEGACY_RATINGS: Record<string, { ratingValue: string; reviewCount: number }> =
   legacyRatings.ratings;
 import type { Faq } from './site';
-import { PACK_PRICE, PACK_QTY, UNIT_LINE } from './order';
+import { PACK_PRICE_TEXT, PACK_QTY, PACK_LINE } from './order';
 
 const abs = (path: string) => `${site.url}${path}`;
 
@@ -139,13 +139,13 @@ const RETURN_POLICY = {
  * single site-wide $0.30 per-sleeve entry price, which is also the figure the
  * product pages and the homepage product cards display.
  */
-export const UNIT_PRICE = (PACK_PRICE / PACK_QTY).toFixed(2);
+export const UNIT_PRICE = '0.30';
 /**
- * Owner 2026-11-09: every price Google sees is the per-sleeve starting price
- * ($0.30), never the pack total. The Offer and the Merchant feed both carry
- * UNIT_PRICE with MOQ 100 as the minimum eligible quantity; pages show
- * "Starting from $0.30 per sleeve".
+ * What the offer actually sells (owner 2026-10-23): a run of 100 sleeves for
+ * $30.00. The Merchant feed carries the same price with g:multipack 100, and
+ * every page shows PACK_LINE, so offer, feed and page agree.
  */
+export { PACK_LINE };
 
 /**
  * The same figure formatted for the page. Anything that shows a price to a
@@ -154,8 +154,8 @@ export const UNIT_PRICE = (PACK_PRICE / PACK_QTY).toFixed(2);
  * Center treats as misrepresentation, so the visible figure and the figure in
  * the Offer are physically the same string.
  */
-export const UNIT_PRICE_DISPLAY = UNIT_LINE;
-export const UNIT_PRICE_FROM = UNIT_LINE;
+export const UNIT_PRICE_DISPLAY = PACK_LINE;
+export const UNIT_PRICE_FROM = PACK_LINE;
 
 /**
  * Google drops an offer whose `priceValidUntil` is in the past, so it is
@@ -198,9 +198,9 @@ export function product(input: {
     offers: {
       '@type': 'Offer',
       url: abs(input.url),
-      price: UNIT_PRICE,
+      price: PACK_PRICE_TEXT,
       priceCurrency: 'USD',
-      eligibleQuantity: { '@type': 'QuantitativeValue', minValue: PACK_QTY, unitCode: 'C62', unitText: 'sleeve' },
+      eligibleQuantity: { '@type': 'QuantitativeValue', value: PACK_QTY, unitCode: 'C62' },
       availability: 'https://schema.org/InStock',
       itemCondition: 'https://schema.org/NewCondition',
       priceValidUntil,
