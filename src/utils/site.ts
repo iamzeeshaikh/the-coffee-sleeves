@@ -25,6 +25,8 @@ export interface Product {
   metaTitle: string;
   metaDescription: string;
   shortDescription: string;
+  /** Visible intro beside the order box. shortDescription stays frozen because merchant-feed.xml reads it. */
+  pageIntro?: string;
   description: string;
   specifications: string;
   faqs: Faq[];

@@ -73,4 +73,7 @@ const published = new Date(post.date + 'T12:00:00Z').toLocaleDateString('en-US',
   .post-body :global(ul), .post-body :global(ol) { margin: 0 0 14px; padding-left: 22px; }
   .post-body :global(li) { margin-bottom: 6px; line-height: 1.65; }
   .post-body :global(a) { color: #8a5a2b; text-decoration: underline; }
+  .post-body :global(table) { display: block; overflow-x: auto; width: 100%; border-collapse: collapse; margin: 6px 0 18px; font-size: 0.95rem; }
+  .post-body :global(th), .post-body :global(td) { border-bottom: 1px solid #ecdccd; padding: 8px 10px; text-align: left; vertical-align: top; }
+  .post-body :global(th) { background: #faf6f2; font-weight: 600; white-space: nowrap; }
 </style>

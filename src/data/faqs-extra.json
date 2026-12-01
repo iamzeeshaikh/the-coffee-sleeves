@@ -1,9 +1,4 @@
 {
-  "shop": [
-    {"q": "Are the prices shown on shop listings final?", "a": "Yes. Every standard printed design starts from {unit}, with free shipping in the US, and the checkout shows your total before you place the order. Only runs above 5,000 sleeves, or special finishes such as embossing or a custom die cut, are priced on a free quote before you approve anything."},
-    {"q": "What happens after I find a sleeve I like in the shop?", "a": "Open the sleeve, choose how many sleeves you need (minimum order 100) and place your order at checkout. Our designers prepare the artwork, you approve a free digital proof and pay the PayPal or bank transfer invoice, and production takes 7-10 business days after approval."},
-    {"q": "Which sleeves in the shop suit very hot drinks or long walks?", "a": "Corrugated sleeves. Their fluted layer traps air between the cup and the hand, which slows heat more than a flat sleeve and gives a firmer grip on wet cups. They suit drive-thru, delivery and customers who carry drinks a long way from the counter."}
-  ],
   "about-us": [
     {"q": "What kind of company is The Coffee Sleeves?", "a": "We are a US-based custom packaging company that focuses on coffee cup sleeves. We make kraft, cardboard, paper and corrugated sleeves in printed, branded, blank and seasonal styles, sized for standard hot cups, and we also supply paper hot cups with matching sleeves and lids."},
     {"q": "How do you decide between digital and offset printing for an order?", "a": "It mostly comes down to quantity. Smaller runs are printed in full color with digital printing, while larger quantities can use offset printing. Spot color printing is used when a brand color needs to stay consistent from one batch to the next."},
@@ -33,27 +28,6 @@
     {"q": "Can the sizing guide help me measure my own cups?", "a": "Yes. It shows how to record the top diameter, bottom diameter and height of each cup, then run a simple slide test with filled cups. Those numbers become an ordering sheet you can send with your quote request."},
     {"q": "Do the guides link to sleeves I can actually order?", "a": "Yes. Each guide links to the product pages that match its advice, such as 8oz cup sleeves in the sizing guide or corrugated sleeves in the heat guide, so you can move from reading straight to comparing real options."},
     {"q": "Can your team apply a guide to my own cups and drinks?", "a": "Yes. Order any sleeve from its product page, starting from {unit}, and add notes from the guides you have read. For runs over 5,000 sleeves, send your quantity, material and cup size through the quote form and we reply within 24 hours. Design help is free with every order."}
-  ],
-  "cup-sleeves": [
-    {"q": "What shapes and details can custom cup sleeves have?", "a": "Custom cup sleeves come in wrap-around, die-cut and locked shapes. You can add finger notches, locking tabs or cut windows, and each sleeve can be made in the taper, height and thickness that matches the cups you already use."},
-    {"q": "What quantity range can a wholesale cup sleeve order cover?", "a": "The minimum order (MOQ) is 100 sleeves, and orders go up in steps of 100 to 5,000 sleeves, all starting from {unit}, straight from the product page. That range suits a single trial or event as well as months of supply for a chain. Runs over 5,000 sleeves are priced on a quote."},
-    {"q": "Does ordering cups, lids and sleeves together make reorders easier?", "a": "Yes. One order covers the cup, the lid and the sleeve, so sizes stay consistent and you do not have to match parts from different suppliers. When you restock, the whole setup is reordered in one step instead of three."}
-  ],
-  "sleeve-materials": [
-    {"q": "Do corrugated sleeves need more storage space than flat sleeves?", "a": "A little. The fluted layer makes corrugated sleeves slightly thicker than flat kraft, cardboard or paper sleeves, so plan a bit more shelf room behind the counter. They still ship flat and stack neatly, and they keep their shape in stacks."},
-    {"q": "Which material holds up best in dispensers and stacks?", "a": "Corrugated board. Its fluted ridges keep their shape in stacks and dispensers instead of flattening, and the textured surface gives a firm grip. Heavier cardboard grades with reinforced fold lines also hold their shape well through busy rushes on larger cups."},
-    {"q": "Does kraft come in more than one weight?", "a": "Yes. Kraft is available in standard and heavy weights and in recycled kraft blends. Heavier kraft feels sturdier on larger, hotter cups, while the standard weight slides on quickly for everyday service. Our team can suggest a weight once we know your cups."},
-    {"q": "Can every material be printed and finished the same way?", "a": "Yes. Kraft, cardboard, paper and corrugated sleeves can all be printed, finished and sized in the same way. The main differences are feel, look and heat comfort, plus color tone, since colors appear warmer and more muted on kraft than on white board."}
-  ],
-  "sleeve-styles": [
-    {"q": "Which sleeve styles are included in this group?", "a": "Twelve looks: fully printed and branded sleeves, plain blank wraps, solid black, white and pink options, cute and funny designs, and Christmas and holiday artwork. Fit and heat comfort stay the same across every style, so the choice comes down to how you want cups to look."},
-    {"q": "Which sleeve style is quickest to set up?", "a": "Blank sleeves. There is no artwork to design or approve, so you only confirm the cup size, the board and the quantity. They suit offices, mobile carts and event stations that want a tidy cup without a design step."},
-    {"q": "What do cute and funny sleeve styles usually feature?", "a": "Cute sleeves use soft patterns, small mascots and simple icons, while funny sleeves carry one-liners and quirky illustrations that give customers something to share. Both can include your logo, and our designers create the artwork for free if you do not have a designer."}
-  ],
-  "sleeve-usage": [
-    {"q": "Can event sleeves show a sponsor logo or schedule note?", "a": "Yes. Beverage sleeves for events can be printed with an event name, a sponsor logo or a schedule note next to your own branding. Keep the layout simple so guests can read it at a glance while drinks move across trays and tables."},
-    {"q": "How should reusable office sleeves be cared for?", "a": "Keep them dry and store them flat between uses. Reusable sleeves use thicker or layered board, with an optional water-resistant coating, so they hold their shape through repeated handling and stay in use far longer than a single-use sleeve."},
-    {"q": "What kinds of promotions work well on a printed sleeve?", "a": "A new drink, a seasonal offer, a loyalty program or an online ordering link all fit well. Print one clear message on the front panel beside the logo, and choose matte, gloss or spot UV so it stands out under store lighting."}
   ],
   "shipping-policy": [
     {"q": "How long does order processing take before shipping?", "a": "Standard processing takes 1-3 business days. Orders with a custom size or custom printing take 7-10 business days after proof approval. Delivery time starts only after processing is complete, so add the delivery window for your location to these figures."},

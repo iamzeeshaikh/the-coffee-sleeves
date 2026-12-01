@@ -14,7 +14,13 @@ export type PageExtra = {
   metaTitle: string;
   metaDescription: string;
   blurb?: string;
-  sections: { title: string; body: string; bullets?: string[] }[];
+  sections: {
+    title: string;
+    body: string;
+    steps?: string[];
+    bullets?: string[];
+    table?: { caption?: string; head: string[]; rows: string[][] };
+  }[];
   faqs: { q: string; a: string }[];
 };
 

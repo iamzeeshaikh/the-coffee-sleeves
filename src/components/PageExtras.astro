@@ -9,7 +9,13 @@ import { UNIT_LINE } from '../utils/order';
  * site-wide entry price so the visible figure always matches the Offer.
  */
 export interface Extra {
-  sections: { title: string; body: string; bullets?: string[] }[];
+  sections: {
+    title: string;
+    body: string;
+    steps?: string[];
+    bullets?: string[];
+    table?: { caption?: string; head: string[]; rows: string[][] };
+  }[];
   faqs: { q: string; a: string }[];
 }
 
@@ -36,10 +42,30 @@ const rich = (s: string) =>
         <div class="tcs-extras-block">
           <h2 id={i === 0 ? `${id}-extras` : undefined}>{s.title}</h2>
           {s.body.split('\n\n').map((p) => <p set:html={rich(p)} />)}
+          {s.steps && s.steps.length > 0 && (
+            <ol>
+              {s.steps.map((b) => <li set:html={rich(b)} />)}
+            </ol>
+          )}
           {s.bullets && s.bullets.length > 0 && (
             <ul>
               {s.bullets.map((b) => <li set:html={rich(b)} />)}
             </ul>
+          )}
+          {s.table && (
+            <div class="tcs-extras-table">
+              <table>
+                {s.table.caption && <caption>{s.table.caption}</caption>}
+                <thead>
+                  <tr>{s.table.head.map((h) => <th scope="col">{h}</th>)}</tr>
+                </thead>
+                <tbody>
+                  {s.table.rows.map((r) => (
+                    <tr>{r.map((c) => <td set:html={rich(c)} />)}</tr>
+                  ))}
+                </tbody>
+              </table>
+            </div>
           )}
         </div>
       ))
@@ -81,9 +107,39 @@ const rich = (s: string) =>
     color: #5a4636;
     line-height: 1.75;
   }
-  .tcs-extras ul {
+  .tcs-extras ul,
+  .tcs-extras ol {
     margin: 10px 0 0;
-    padding-left: 1.2em;
+    padding-left: 1.4em;
+  }
+  .tcs-extras-table {
+    overflow-x: auto;
+    margin: 16px 0 0;
+  }
+  .tcs-extras-table table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 0.95rem;
+    min-width: 520px;
+  }
+  .tcs-extras-table caption {
+    text-align: left;
+    font-weight: 600;
+    color: #2c1810;
+    padding-bottom: 8px;
+  }
+  .tcs-extras-table th,
+  .tcs-extras-table td {
+    border-bottom: 1px solid #ecdccd;
+    padding: 9px 10px;
+    text-align: left;
+    vertical-align: top;
+    color: #5a4636;
+  }
+  .tcs-extras-table th {
+    color: #2c1810;
+    font-weight: 600;
+    background: #faf6f2;
   }
   .tcs-extras a {
     color: #a0521a;
