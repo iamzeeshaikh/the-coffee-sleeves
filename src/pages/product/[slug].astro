@@ -83,7 +83,7 @@ const schemas = [
         </div>
         <div class="tcs-product-summary-col">
           <OrderBox slug={product.slug} />
-          <div class="entry-content" set:html={product.shortDescription} />
+          <div class="entry-content" set:html={product.pageIntro ?? product.shortDescription} />
           <a class="tcs-product-cta" href="#instant-quote">Or ask for a quote</a>
         </div>
         <div class="tcs-product-form-col" id="instant-quote">

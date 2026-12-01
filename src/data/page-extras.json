@@ -2,35 +2,83 @@
   "shop": {
     "metaTitle": "Shop Cup Sleeves by Size, Material and Use | Full Range",
     "metaDescription": "Shop cup sleeves in one place: kraft, corrugated, white, black, printed and seasonal styles for 8 oz to 20 oz cups. Orders from 100 pieces, free design help.",
-    "blurb": "Every cup sleeve we make is listed on this page, from plain kraft and corrugated wraps to fully printed, branded and seasonal designs. Use the grid to compare sleeves by cup size, material and how you plan to use them, then order the one that suits your counter, from a minimum order of 100. Every sleeve can carry your logo, orders start at 100 pieces, design help is free, and standard production takes 7-10 business days after you approve your proof.",
+    "blurb": "Every coffee sleeve we make is on this page: plain kraft and white wraps, micro-flute corrugated sleeves, sleeves sized for 8 oz cups and for the 12 to 20 oz family, full-color printed and branded designs, and seasonal runs. Buy them in bulk straight from the product page, from 100 sleeves up to 5,000, or ask for a custom quote above that. Design help and the proof are free, sleeves are made in 7-10 business days from proof approval, and shipping to any US address is free.",
     "sections": [
       {
-        "title": "Browse the Range by Cup Size",
-        "body": "Most counters pour into 8 oz, 12 oz, 16 oz and 20 oz cups, and our sleeves are cut to fit each of those standard sizes. Fit depends on the diameter and taper of the cup as much as its ounce rating, so two 12 oz cups from different suppliers can need slightly different sleeves. If you serve short espresso drinks, start with our [8oz cup sleeves](/product/8oz-cup-sleeves/), which are sized for the smaller cup profile. For mixed menus, one design can be produced across several sizes so every cup carries the same look. If your cups fall outside the standard range, send us the top diameter, bottom diameter and height, and we will size a custom die line to match.",
+        "title": "Buying Coffee Sleeves in Bulk",
+        "body": "Every printed design starts from {unit}, with free shipping in the US. You pick the quantity on the product page in steps of 100, so the same sleeve can be bought as a 100-piece trial or as a full restock without changing how you order. The table shows how buyers at each volume usually order and which print route we use. If you are over 5,000 sleeves, or want embossing or a custom die cut, [ask for a bulk custom quote](/get-quote/) with your cup size, board and artwork, and our team replies within 24 hours.",
+        "table": {
+          "head": [
+            "Quantity",
+            "Who usually orders it",
+            "Print route",
+            "How to order"
+          ],
+          "rows": [
+            [
+              "100 to 500",
+              "A new cafe testing fit, a pop-up, a single event",
+              "Digital, full color",
+              "Product page"
+            ],
+            [
+              "500 to 2,000",
+              "One busy counter restocking every few weeks",
+              "Digital, full color",
+              "Product page"
+            ],
+            [
+              "2,000 to 5,000",
+              "Several locations, catering, a roaster supplying accounts",
+              "Digital, or offset where it suits the run",
+              "Product page"
+            ],
+            [
+              "Over 5,000",
+              "Chains, campus and hospital cafes, sponsor runs",
+              "Offset, with spot color matching",
+              "Custom quote"
+            ]
+          ]
+        }
+      },
+      {
+        "title": "How Bulk Sleeves Arrive and Store",
+        "body": "Sleeves are die cut, glued at one side seam and shipped folded flat, so a stack opens with one squeeze at the counter. Single-ply kraft and white board pack tightly. Corrugated sleeves have a fluted inner layer and take roughly twice the carton space of the same count in flat board, which matters if your stockroom is a shelf behind the espresso machine. Keep cartons off the floor and away from the dishwasher steam, because damp board softens at the seam. If space is tight, ask for the carton count and carton size on your quote before you commit to a large single delivery.",
         "bullets": [
-          "8 oz cups for espresso drinks and short servings",
-          "12 oz and 16 oz cups for everyday lattes, tea and drip coffee",
-          "20 oz cups for large takeaway orders",
-          "Custom sizes cut to your own cup measurements"
+          "Flat-packed and pre-glued, ready to pop open",
+          "Corrugated: plan about double the shelf space of flat board",
+          "Store dry and flat; damp board softens at the glue seam",
+          "Carton count and carton size confirmed on request with your quote"
         ]
       },
       {
-        "title": "Compare Sleeves by Material",
-        "body": "Material sets the feel of the sleeve, the look of your print and how much heat reaches the hand. Natural kraft gives an earthy, uncoated look and prints logos cleanly. White paperboard shows bright, full-color artwork and sharp small text. Corrugated board adds a fluted air layer for extra insulation on very hot drinks, and recycled paper builds suit brands that want to cut waste. Every option sits on the outside of the cup, ships flat and stacks neatly behind the counter. Our [guide to sleeve materials](/product-category/sleeve-materials/) puts the four main boards side by side so you can weigh heat comfort, grip and print color before you choose."
-      },
-      {
-        "title": "Shop by How the Sleeves Will Be Used",
-        "body": "The same cup can need a different sleeve depending on where it is served. A busy counter needs sleeves that slide on in one motion and come out of a stack cleanly. An event station needs sleeves that stay firm on trays and during long walks. An office pantry may prefer a sturdier sleeve that is used more than once. Our [sleeves grouped by use](/product-category/sleeve-usage/) cover each of these settings.",
-        "bullets": [
-          "Daily cafe service: disposable and hot cup sleeves that apply fast",
-          "Events and catering: printed sleeves that carry an event name or sponsor logo",
-          "Winter menus: Christmas and holiday designs for limited-time drinks",
-          "Offices and commuters: reusable sleeves built for repeat use"
+        "title": "Reordering the Same Sleeve",
+        "body": "Most bulk buyers reorder the same sleeve several times a year, so the second order should be easier than the first. We keep your approved artwork on file. When you reorder, the steps are short:",
+        "steps": [
+          "Quote your previous order number by email or in the order notes.",
+          "Confirm the quantity, and tell us if the cup brand has changed since last time.",
+          "Check the fresh proof we send, even if nothing changed.",
+          "Approve it; production starts and takes 7-10 business days."
         ]
       },
       {
-        "title": "From Browsing to a Printed Order",
-        "body": "Every printed design starts from {unit}, with free shipping in the US. Order straight from the product page from a minimum order of 100 up to 5,000 sleeves. For larger runs or special finishes, ask for a free quote; our team replies within 24 hours. Design help is included with every order, with up to 3 free revisions, and you approve a digital proof before anything is printed. Production takes 7-10 business days after approval, and US delivery takes 3-7 business days. Once your sleeves ship, you receive a tracking number by email. When you have found the sleeve you want, order it from its page, or [request a free quote](/get-quote/) for runs over 5,000 sleeves with the quantity, material and cup size."
+        "title": "Start From Your Cup Size",
+        "body": "Fit comes from the cup's diameter and taper, not its ounce label. Most 12, 16 and 20 oz hot cups share a 90 mm rim and can often use one sleeve, while the 8 oz cup has a smaller 80 mm rim and needs its own. For short espresso drinks, our [8oz cup sleeves](/product/8oz-cup-sleeves/) are cut for that smaller profile. If you use an unusual cup, send the rim diameter, base diameter and height and we set the die line from those numbers on your proof.",
+        "bullets": [
+          "8 oz: smaller sleeve for the 80 mm rim",
+          "12 to 20 oz: one sleeve often covers the 90 mm family",
+          "10 oz: same lid as 12 oz but a shorter cup, so check fit",
+          "Specialty cups: custom die line from your measurements"
+        ]
+      },
+      {
+        "title": "Pick the Board Before the Design",
+        "body": "Board sets the color your print can reach and how warm the cup feels. Natural kraft takes dark, bold logos well but mutes pale colors. White board shows photos, gradients and small type cleanly. Corrugated micro-flute traps air against the cup for very hot drinks and long carries, but fine hairlines lose detail on the fluted surface. Recycled-content board suits buyers who want to cut virgin fiber. Our [comparison of sleeve materials](/product-category/sleeve-materials/) sets kraft, cardboard, paper and corrugated side by side."
+      },
+      {
+        "title": "Match the Sleeve to Where It Is Used",
+        "body": "A drive-thru window, a wedding coffee cart and an office pantry ask different things of a sleeve. Counters want speed off the stack, events want a sleeve that stays put on a tray, and offices may want one that survives a few days of use. Our [sleeves grouped by how they are used](/product-category/sleeve-usage/) split the range by setting so you can skip the ones that do not fit your service."
       }
     ],
     "faqs": [
@@ -39,24 +87,36 @@
         "a": "Open any sleeve, choose how many sleeves you need (minimum order 100) and place the order: every design starts from {unit} with free US shipping. We email a free digital proof, and you pay by PayPal or bank transfer invoice once you approve it."
       },
       {
-        "q": "How do I choose between two similar sleeves in the grid?",
-        "a": "Start with your cup size, then decide on the look you want: natural kraft, bright white, a solid color or full printed artwork. If two sleeves still seem close, call (503) 461-4788 or email info@thecoffeesleeves.com and our team will point you to the one that suits your drinks and service style."
+        "q": "Can I buy coffee sleeves in bulk without printing?",
+        "a": "Yes. Plain kraft, white and corrugated sleeves are sold in bulk with no artwork. You confirm the cup size, the board and the quantity, and the order skips the design step."
       },
       {
-        "q": "Can every sleeve in the shop be made in a custom size?",
-        "a": "Yes. Each sleeve can be sized to your own cup by matching the wrap length, height and curve to the cup diameter and taper. Share the top and bottom diameter and the cup height with your order or in the order notes."
+        "q": "What counts as a bulk order here?",
+        "a": "Any quantity from 100 to 5,000 sleeves can be ordered on the product page. Above 5,000, or with embossing or a custom die cut, we price the run on a custom quote and reply within 24 hours."
       },
       {
-        "q": "Can I order sleeves with no printing at all?",
-        "a": "Yes. Blank sleeves give you the same grip and heat comfort without artwork, which keeps setup simple. You only need to confirm the cup size, board and quantity."
+        "q": "Do larger quantities change the print method?",
+        "a": "Short and mid runs are printed digitally in full color. Very large runs usually move to offset, which holds color steadily across tens of thousands of sleeves and lets us match a spot color."
       },
       {
-        "q": "Do you sell cups and lids as well as sleeves?",
-        "a": "Yes. Our cups with sleeves and lids listing pairs paper hot cups with a matching sleeve and a lid that sits firmly on the rim, so the whole drink setup comes from one order."
+        "q": "Can one bulk order cover two cup sizes?",
+        "a": "Tell us both sizes when you order. The same artwork can be set on an 8 oz sleeve and a 12 to 20 oz sleeve, and you get a proof for each so the logo sits in the right place on both."
+      },
+      {
+        "q": "How much storage space do bulk sleeves need?",
+        "a": "Flat kraft and white sleeves pack tightly. Corrugated sleeves take roughly twice the space for the same count. Ask for the carton count and carton size on your quote if your stockroom is small."
+      },
+      {
+        "q": "Will a reorder match my last batch?",
+        "a": "We print from the artwork you approved last time, on the same board and size unless you ask for a change. You still get a fresh proof to check before production starts."
       },
       {
         "q": "Which listing should I check for seasonal designs?",
         "a": "Christmas and holiday sleeves sit in the sleeve styles group, and Christmas cup sleeves sit in the cup sleeves group. Both can be printed with your own festive artwork and brand colors."
+      },
+      {
+        "q": "Do you sell cups and lids as well as sleeves?",
+        "a": "Yes. Our cups with sleeves and lids listing pairs paper hot cups with a matching sleeve and a lid that sits firmly on the rim, so the whole drink setup comes from one order."
       },
       {
         "q": "Is free delivery available on shop orders?",
@@ -67,227 +127,453 @@
   "sleeve-styles": {
     "metaTitle": "Coffee Sleeve Styles: Printed, Kraft, Blank and Holiday",
     "metaDescription": "Compare coffee sleeve styles side by side: printed, branded, blank, black, white, pink and holiday designs, with matte, gloss, spot UV or embossed finishes.",
-    "blurb": "Coffee sleeve styles change how a cup looks in the hand, while the fit and heat comfort stay the same. This group brings together twelve looks: fully printed and branded sleeves, plain blank wraps, solid black, white and pink options, playful cute and funny designs, and Christmas and holiday artwork for winter menus. Every style can be cut for 8 oz to 20 oz cups, finished in matte, gloss, spot UV or embossing, and ordered from 100 pieces.",
+    "blurb": "Sleeve styles are about how the cup looks in the hand. Fit and heat comfort come from the size and the board, which stay the same whichever style you pick. This group holds twelve looks: printed and branded sleeves, plain blank wraps, solid white, black and pink sleeves, cute and funny designs, holiday and Christmas runs, and a style cut for 8 oz cups. Each can be finished matte, gloss or spot UV and ordered from 100 pieces.",
     "sections": [
       {
+        "title": "Coffee Sleeve Styles Compared",
+        "body": "Use the table to narrow the twelve styles to two or three, then open those product pages for sizes and print details.",
+        "table": {
+          "head": [
+            "Style",
+            "Usual board",
+            "Print",
+            "Good fit for"
+          ],
+          "rows": [
+            [
+              "Printed",
+              "White board or kraft",
+              "Full color, one side or full wrap",
+              "Cafes putting artwork or a menu message on every cup"
+            ],
+            [
+              "Branded",
+              "White board or kraft",
+              "Logo-led, spot color for brand matching",
+              "Chains and roasters that need every store to match"
+            ],
+            [
+              "Blank",
+              "Kraft, white or corrugated",
+              "None",
+              "Carts, offices, events that skip artwork"
+            ],
+            [
+              "White",
+              "White board",
+              "Optional, prints brightest",
+              "Small text, QR codes, photos"
+            ],
+            [
+              "Black",
+              "Printed black on board",
+              "Light ink or spot UV on black",
+              "A darker look that hides scuffs"
+            ],
+            [
+              "Pink",
+              "Dyed kraft or printed white board",
+              "Optional",
+              "Bakeries, campaigns, seasonal drinks"
+            ],
+            [
+              "Cute and funny",
+              "White board",
+              "Full color illustration",
+              "Shareable cups, kids' menus, campus cafes"
+            ],
+            [
+              "Holiday and Christmas",
+              "White board or kraft",
+              "Seasonal artwork",
+              "Winter menus, gifting, limited runs"
+            ]
+          ]
+        }
+      },
+      {
         "title": "Printed and Branded Styles",
-        "body": "Printed sleeves are the most popular choice for cafes that want their name on every cup that leaves the counter. Full-color printing handles logos, gradients and photos, while spot color printing keeps a brand color consistent from one batch to the next. Branded sleeves put the logo front and center in a clean layout that stays readable on a curved cup wall. If this is your first run, our [printed sleeve style](/product/printed-coffee-sleeves/) is the simplest place to begin, and our designers will set up the artwork for you at no extra cost.",
+        "body": "A printed sleeve can carry a full illustration, while a branded sleeve keeps to the logo and brand colors so it reads at a glance. Full-color digital print handles gradients and photos; spot color holds a brand color steady from one batch to the next, which matters once you reorder. For a first run, our [printed sleeve style](/product/printed-coffee-sleeves/) is the simplest place to begin, and design help with up to 3 revisions is free.",
         "bullets": [
-          "Full-color, spot color or one-color printing",
-          "Logo, web address, QR code or short message on the front panel",
-          "Print on one side or both sides of the sleeve",
-          "Free design with up to 3 revisions before your proof"
+          "Logo on the panel opposite the glue seam",
+          "Web address, QR code or a short line under the logo",
+          "One side, both sides or a full wrap",
+          "Matte for low glare, gloss for richer color, spot UV on the logo"
         ]
       },
       {
         "title": "Plain and Solid Color Styles",
-        "body": "Not every counter needs full artwork. Blank sleeves give the same grip and heat comfort with no print setup, which suits offices, mobile carts and event stations that want a tidy cup without a design step. White sleeves offer a bright, smooth surface where logos look sharp and text reads dark and clear. Black sleeves give a premium look and hide light scuffs and fingerprints better than lighter sleeves when stacks are handled often. Pink sleeves come in tones from blush to hot pink, made either from dyed kraft or printed color on white board. Our [blank sleeve style](/product/blank-coffee-sleeves/) is the quickest of these to set up because there is no artwork to approve."
+        "body": "Plain sleeves are the quickest to set up because there is no artwork to approve, only a size, a board and a count. White gives a clean cup and leaves room to add a stamp or sticker later. Black reads as more formal and hides fingerprints in a busy stack. Pink comes either from dyed kraft, which gives a softer tone, or from ink on white board for an exact shade. Our [blank sleeve style](/product/blank-coffee-sleeves/) covers the unprinted options in kraft, white and corrugated."
       },
       {
-        "title": "Seasonal and Playful Styles",
-        "body": "Seasonal sleeves let you change the look of your cups without changing your cups. Christmas and holiday sleeves carry festive patterns, greetings and limited-edition artwork for winter drinks, pop-ups and corporate gifting. Cute sleeves lean on soft patterns, small mascots and simple icons, while funny sleeves carry one-liners and quirky illustrations that give customers something to share. Because standard production takes 7-10 business days after proof approval, plan seasonal runs early. Our [holiday sleeve style](/product/holiday-coffee-sleeves/) covers menu launches, gift sets and seasonal timing in more detail.",
-        "bullets": [
-          "Christmas and holiday artwork for winter menus",
-          "Cute designs with soft patterns and small icons",
-          "Funny designs with jokes and witty one-liners",
-          "Room for a drink name or short seasonal message"
+        "title": "Seasonal, Cute and Funny Styles",
+        "body": "Seasonal sleeves change the look of the cup without changing the cup, and a short run of 100 to 500 is enough to test a new drink. Production is 7-10 business days after proof approval plus 3-7 days in transit, so work back from your launch date. Our [holiday sleeve style](/product/holiday-coffee-sleeves/) covers winter menus in more detail.",
+        "steps": [
+          "Pick the launch date and count back about four weeks.",
+          "Send artwork or a brief; our designers return a proof.",
+          "Approve the proof at least 17 business days before launch: up to 10 for production and up to 7 in transit.",
+          "Keep the same die line as your everyday sleeve so staff do not relearn it."
         ]
       },
       {
-        "title": "Finishes, Embossing and Size Options",
-        "body": "A finish changes both the look and the feel of a sleeve. Matte keeps glare low under cafe lighting and gives a soft, natural grip. Gloss makes colors look richer and sharper. Spot UV adds a shiny highlight to a logo or one part of the design, and embossing raises part of the surface so the sleeve feels textured in the hand. Some styles also offer embossed grip zones or a soft-touch feel. Every style can be sized for standard 8 oz, 12 oz, 16 oz and 20 oz cups, and our [8 oz sleeve style](/product/8-oz-coffee-sleeves/) is cut for smaller cup profiles used for short espresso drinks."
+        "title": "Finishes and Size Options",
+        "body": "Matte keeps glare low under cafe lights and feels soft. Gloss makes colors look deeper. Spot UV adds gloss to just the logo. Embossing raises part of the design and is quoted separately. Every style can be cut for 8, 12, 16 and 20 oz cups, and our [8 oz sleeve style](/product/8-oz-coffee-sleeves/) is set for the smaller 80 mm rim used for espresso drinks."
       }
     ],
     "faqs": [
       {
         "q": "Which sleeve style suits a new cafe best?",
-        "a": "Most new cafes start with a printed or branded sleeve that shows the logo on every takeaway cup. If you want to keep setup simple while your branding settles, blank kraft or white sleeves are a clean first step, and you can add printed sleeves later."
+        "a": "A printed or branded sleeve puts your name on every takeaway cup. If your logo is still being finalized, start with plain kraft or white sleeves and move to printed once the artwork is settled."
       },
       {
-        "q": "Can the same artwork be printed on kraft and white sleeves?",
-        "a": "Yes. The same layout can be set up on both boards. Colors look warmer and more muted on kraft, while white board shows brighter color and sharper small text, so our designers may adjust contrast slightly for each."
+        "q": "Can the same artwork go on kraft and white sleeves?",
+        "a": "Yes. Colors print warmer and more muted on kraft, and pale colors can almost disappear, so our designers may darken or simplify the artwork for the kraft version and show both on the proof."
       },
       {
-        "q": "What is the difference between black and white sleeves?",
-        "a": "White sleeves give a bright surface for sharp, colorful printing. Black sleeves give a darker, premium look and hide light scuffs and fingerprints better when stacks are handled often. Both offer the same grip and heat comfort."
+        "q": "How are black sleeves printed?",
+        "a": "Black is usually printed as solid ink across white or kraft board. Your logo then prints in a lighter ink or is left as unprinted board, and spot UV on black gives a subtle shine."
       },
       {
-        "q": "Can embossing be added to a printed sleeve?",
-        "a": "Yes. Embossing can raise a logo or pattern on a printed sleeve, and some styles offer embossed grip zones that add texture where fingers rest. Embossing can be combined with matte, gloss or spot UV finishes."
+        "q": "Can embossing be added to a printed style?",
+        "a": "Yes. Embossing can raise a logo or a grip pattern on a printed sleeve and can be combined with matte, gloss or spot UV. Embossed runs are priced on a custom quote."
       },
       {
         "q": "Do blank sleeves need any artwork?",
-        "a": "No. Blank sleeves are made with no print, so you only confirm the cup size, the board and the quantity. They still give the same grip and heat comfort as printed styles."
-      },
-      {
-        "q": "Can I get cute or funny designs if I have no designer?",
-        "a": "Yes. Design help is free with every order. Share your brand colors, your tone and any jokes or themes you like, and our designers will create the artwork and send you a digital proof to review."
+        "a": "No. You only confirm the cup size, the board and the quantity, and there is no proof to approve for print."
       },
       {
         "q": "Are pink sleeves made from pink board or printed color?",
-        "a": "Both are possible. Pink sleeves can be made from dyed kraft for a softer look or printed in pink on white board for an exact shade, from light blush to hot pink."
+        "a": "Both are possible. Dyed kraft gives a softer, slightly uneven pink; ink on white board hits an exact shade from pale blush to bright pink."
+      },
+      {
+        "q": "Can I order cute or funny designs without a designer?",
+        "a": "Yes. Send your brand colors, the tone you want and any lines you like, and our designers draw the artwork for free and send a proof."
+      },
+      {
+        "q": "How early should I order holiday sleeves?",
+        "a": "Count back from the launch: up to 10 business days to make them, up to 7 to deliver, plus a day or two for the proof. Approving four weeks ahead leaves a small buffer."
+      },
+      {
+        "q": "Does the style change how hot the cup feels?",
+        "a": "No. Heat comfort depends on the board, flat or corrugated, not on the style or print. Any style can be made on corrugated board if your drinks run very hot."
+      },
+      {
+        "q": "Which style is quickest to set up?",
+        "a": "Blank sleeves, because there is no artwork step. Among printed styles, a one-color logo on kraft is the fastest to proof."
       }
     ]
   },
   "sleeve-materials": {
     "metaTitle": "Coffee Sleeve Materials: Kraft, Cardboard, Paper, Corrugated",
     "metaDescription": "Compare coffee sleeve materials: natural kraft, smooth cardboard, light paperboard and fluted corrugated. See how each one handles heat, grip and print color.",
-    "blurb": "The four coffee sleeve materials we offer are kraft, cardboard, paper and corrugated board, and each one balances heat comfort, grip and print quality in its own way. Kraft gives a natural brown look, cardboard and white paperboard show the brightest color, and corrugated board adds a fluted air layer for hotter drinks. All four sit on the outside of the cup, ship flat, fit standard 8 oz to 20 oz cups and can be printed with your logo.",
+    "blurb": "Coffee sleeves are made from four boards: natural kraft, smooth cardboard, lighter paperboard and fluted corrugated. The board decides how warm the cup feels, how the sleeve grips, how your print looks and how much shelf space the order takes. All four sit on the outside of the cup, ship flat, are cut for 8 oz through 20 oz cups and take your logo in print.",
     "sections": [
       {
-        "title": "Kraft: A Natural Look With Clean Logo Print",
-        "body": "Kraft board has a warm brown color and a slightly textured feel that many customers like for grip. It suits cafes with a minimal or earthy style, and it hides minor scuffs well during daily handling. Logos print cleanly on kraft, although colors look more muted than they do on white board, so bold, simple artwork tends to read best. Kraft is available in standard and heavy weights and in recycled kraft blends, and it is one of our recyclable options. If a natural look matters most, our [kraft sleeve material](/product/kraft-coffee-sleeves/) is the place to start. Because kraft is uncoated in its natural form, it is also one of the simplest sleeves to place in paper recycling where local programs accept paperboard."
+        "title": "Sleeve Materials Side by Side",
+        "body": "Board weights across our sleeves run from roughly 200 to 400 GSM. Corrugated is measured by flute rather than weight; sleeves use micro-flute, the thin E and F grades, not the coarse flute of a shipping box.",
+        "table": {
+          "head": [
+            "Board",
+            "Build",
+            "Heat comfort",
+            "Print result",
+            "Storage"
+          ],
+          "rows": [
+            [
+              "Kraft",
+              "Single-ply brown paperboard",
+              "Good on most drinks",
+              "Dark, bold logos; pale colors look muted",
+              "Packs tight"
+            ],
+            [
+              "Cardboard (white)",
+              "Heavier single-ply board, smooth face",
+              "Good, stiffer on large cups",
+              "Brightest color and sharpest small text",
+              "Packs tight"
+            ],
+            [
+              "Paper",
+              "Lighter single-ply kraft or white",
+              "Fine for normal serving temperatures",
+              "Clean color on white, natural on kraft",
+              "Packs tightest"
+            ],
+            [
+              "Corrugated",
+              "Fluted layer with a smooth printed liner",
+              "Best: air trapped in the flutes",
+              "Bold layouts; hairlines lose detail",
+              "About twice the space"
+            ]
+          ]
+        }
       },
       {
-        "title": "Cardboard and Paper: Smooth Surfaces for Bright Color",
-        "body": "Cardboard and paper sleeves are made from paperboard with a smooth surface, including white board and recycled paperboard. White board gives the brightest, most accurate color and the sharpest small text, which matters when a sleeve carries a detailed logo, drink names or a QR code. Board weights across our sleeves run from roughly 200 to 400 GSM. Heavier cardboard grades, with reinforced fold lines, keep their shape on larger cups and through busy rushes, while lighter paper grades slide on quickly and suit everyday service. Our [cardboard sleeve material](/product/cardboard-coffee-sleeves/) covers the sturdier end of the range.",
+        "title": "Kraft: Brown Board That Hides Wear",
+        "body": "Kraft is unbleached, so it keeps a warm brown color and a light texture that fingers grip well. It hides small scuffs and coffee drips better than white. Print on kraft works best with dark inks and simple shapes, because the brown shows through and pulls pale colors toward beige. Kraft comes in standard and heavy weights and in recycled kraft blends. Our [kraft sleeve material](/product/kraft-coffee-sleeves/) is the usual start for a natural-looking cup. Uncoated kraft is also among the simplest sleeves to recycle where local programs take paperboard."
+      },
+      {
+        "title": "Cardboard and Paper: Smooth Faces for Color",
+        "body": "White board has a smooth, bright face that shows accurate color, photos and type as small as a QR code or a web address. Heavier cardboard grades hold their shape on 16 and 20 oz cups through a rush; lighter paper grades slide on faster and pack tighter. Our [cardboard sleeve material](/product/cardboard-coffee-sleeves/) covers the sturdier end of the range.",
         "bullets": [
-          "White board: brightest color and sharpest text",
+          "White board: brightest color, sharpest text",
           "Recycled paperboard: made with recycled content",
-          "Heavier grades: hold shape on larger, hotter cups",
-          "Lighter grades: quick to apply during rush hours"
+          "Heavier grades: stiffer on larger, hotter cups",
+          "Lighter grades: quickest to apply"
         ]
       },
       {
-        "title": "Corrugated: The Most Insulation",
-        "body": "Corrugated sleeves have a fluted layer of ridges that traps a thin pocket of air between the cup and the hand. That air gap slows heat transfer more than a flat sleeve, and the ridged surface gives a firmer grip when cups are wet or carried quickly. Corrugated sleeves also hold up well in stacks and dispensers instead of flattening. They are made from kraft, white or recycled paper blends and can be printed with your logo, with simple layouts reading best on the textured surface. Corrugated sleeves take up a little more space in storage than flat sleeves, so plan a bit more shelf room behind the counter. For very hot drinks or long walks, our [corrugated sleeve material](/product/corrugated-coffee-sleeves/) gives the most comfort."
+        "title": "Corrugated: Air Gap and Firm Grip",
+        "body": "A corrugated sleeve has a wavy flute layer glued to a flat liner. The flutes face the cup and hold small air channels against it, which slows heat reaching the hand more than any flat board. The outside liner takes your print, in kraft or white. The trade-off is bulk: a corrugated order takes about twice the carton space, and fine lines print less crisply on the fluted surface. For very hot drinks or long carries, our [corrugated sleeve material](/product/corrugated-coffee-sleeves/) gives the most comfort."
       },
       {
-        "title": "How to Choose the Right Material",
-        "body": "Start with the drinks you serve and how far customers carry them, then weigh the look you want for your brand. A drive-thru or delivery menu benefits from more insulation, while a dine-in counter can focus on print quality and speed. Every material can be printed, finished and sized in the same way, so the choice comes down to feel, look and heat comfort. If you are still unsure after comparing the options below, our [paper sleeve material](/product/paper-coffee-sleeves/) is a versatile everyday choice that can be made in kraft or white board.",
-        "bullets": [
-          "Very hot drinks or long carries: corrugated board",
-          "Bright, full-color branding: white board or cardboard",
-          "Natural, earthy look: kraft",
-          "Fast, everyday counter service: paper sleeves",
-          "Lower waste: recyclable kraft and recycled paperboard, checked against local recycling rules for any coating"
+        "title": "Choosing a Board in Four Steps",
+        "body": "Most buyers can settle the material quickly by answering these in order. If you are still between two boards, our [paper sleeve material](/product/paper-coffee-sleeves/) is a sound everyday choice in kraft or white.",
+        "steps": [
+          "How hot is the drink and how far is it carried? Long carries or extra-hot drinks point to corrugated.",
+          "How detailed is the artwork? Photos, small text or QR codes point to white board.",
+          "What look suits the brand? A natural, earthy look points to kraft.",
+          "How much storage do you have? Limited shelf space points to flat board over corrugated."
         ]
       }
     ],
     "faqs": [
       {
         "q": "Which sleeve material keeps hands coolest?",
-        "a": "Corrugated board. Its fluted ridges trap a layer of air between the cup and the hand, which slows heat transfer more than a flat sleeve. Double-wall versions of other materials are another option for hot drinks."
+        "a": "Corrugated board. Its flutes face the cup and trap air, which slows heat transfer more than flat kraft or white board. Heavier flat board helps a little, but not as much as flute."
+      },
+      {
+        "q": "What is the difference between E-flute and F-flute?",
+        "a": "Both are micro-flutes used for sleeves. E-flute is about 1/16 inch thick and gives more cushion; F-flute is about 1/32 inch and gives a slimmer sleeve with a smoother printed face."
       },
       {
         "q": "What board weights are available?",
-        "a": "Our sleeves use board from roughly 200 to 400 GSM depending on the product. Heavier board feels sturdier and suits larger, hotter cups, while lighter board slides on faster during busy service."
+        "a": "Our flat sleeves use board from roughly 200 to 400 GSM depending on the product. Heavier board feels stiffer on larger cups; lighter board slides on faster."
       },
       {
-        "q": "Which material suits a natural, earthy brand?",
-        "a": "Kraft. Its brown color and light texture give a natural look that pairs well with simple one-color or bold logos, and it hides minor scuffs during daily handling."
+        "q": "Why do colors look different on kraft?",
+        "a": "Kraft is brown, and most inks are partly transparent, so the board color shows through. Dark colors hold up well; pale yellows, pinks and light blues shift toward beige."
       },
       {
         "q": "Which material shows the brightest artwork?",
-        "a": "White board, used for our cardboard and white paper sleeves. Its smooth, bright surface gives the most accurate color and the sharpest small text."
+        "a": "White board, used for our cardboard and white paper sleeves. Its smooth, bright face gives the most accurate color and the sharpest small text."
       },
       {
         "q": "Is corrugated board harder to print on?",
-        "a": "Corrugated sleeves print well, but the ridged surface suits bold, simple layouts more than fine detail. Keeping the front panel uncluttered helps the logo stay sharp and readable."
+        "a": "It prints well with bold, simple layouts. Very thin lines and small type can break up over the flutes, so keep detail larger on the front panel."
       },
       {
         "q": "Do all four materials fit the same cup sizes?",
-        "a": "Yes. Kraft, cardboard, paper and corrugated sleeves are all made for standard 8 oz, 12 oz, 16 oz and 20 oz cups, and each can be cut to a custom size for specialty cups."
+        "a": "Yes. Kraft, cardboard, paper and corrugated sleeves are made for 8, 12, 16 and 20 oz cups, and each can be cut to a custom die line for specialty cups."
+      },
+      {
+        "q": "How much more space does corrugated take in storage?",
+        "a": "Roughly twice as much as the same count of flat sleeves. If shelf room is short, mention it when you order and we will tell you how many cartons to expect."
+      },
+      {
+        "q": "Which sleeve material is easiest to recycle?",
+        "a": "Uncoated kraft and plain paperboard are the simplest where local programs accept paperboard. Heavy coatings and laminates make recycling harder, so keep finishes light if that matters to you."
+      },
+      {
+        "q": "Can every material take the same finishes?",
+        "a": "Matte, gloss and spot UV work on all four. Embossing suits flat board better than corrugated, and embossed runs are priced on a custom quote."
       }
     ]
   },
   "sleeve-usage": {
     "metaTitle": "Cup Sleeves for Cafes, Events and Promotions | Shop by Use",
     "metaDescription": "Cup sleeves for cafes, events and promotions: disposable counter sleeves, hot beverage wraps, reusable office sleeves and printed promo runs from 100 pieces.",
-    "blurb": "Choose cup sleeves for cafes, events and promotions by how each cup will be used. Busy counters need disposable sleeves that apply in one motion, event and catering stations need sleeves that stay firm on trays and long walks, and promotions need a clear print area for a logo, offer or QR code. This group covers hot coffee, hot beverage, general beverage, disposable and reusable sleeves, all printable from 100 pieces with free design help.",
+    "blurb": "Choose cup sleeves for cafes, events and promotions by how each cup will be used. A counter needs sleeves that come off the stack and go on in one motion, a catering table needs sleeves that stay put on trays, and a promotion needs a clear panel for a logo, offer or QR code. This group covers hot coffee, hot beverage, general beverage, disposable and reusable sleeves, all printable from 100 pieces with free design help.",
     "sections": [
       {
-        "title": "Everyday Cafe Service",
-        "body": "At a busy counter, the right sleeve is one your team never has to think about. Disposable sleeves ship flat, stack neatly in dispensers and slide onto a cup in one motion, so staff can sleeve and serve without slowing the line. They add a comfortable grip layer and reduce heat on the hand, which removes the need to double-cup fresh drinks. Sleeves made for fresh hot coffee are sized for the cups you use most and keep a steady fit while customers walk, drive or wait. Our [disposable sleeves for daily service](/product/disposable-coffee-sleeves/) are the standard choice for high-volume counters.",
+        "title": "Which Sleeve for Which Setting",
+        "body": "Start with where the drink is handed over and how long it stays in the customer's hand.",
+        "table": {
+          "head": [
+            "Setting",
+            "What matters most",
+            "Usual choice",
+            "Plan ahead"
+          ],
+          "rows": [
+            [
+              "Cafe counter, drive-thru",
+              "Speed off the stack, steady fit",
+              "Disposable or hot coffee sleeves",
+              "Reorder before the last carton"
+            ],
+            [
+              "Catering and events",
+              "Stays put on trays and long walks",
+              "Beverage sleeves, often corrugated",
+              "Approve the proof four weeks out"
+            ],
+            [
+              "Promotions and launches",
+              "Readable print panel, QR space",
+              "Hot beverage sleeves on white board",
+              "Time the run to the campaign date"
+            ],
+            [
+              "Offices and commuters",
+              "Lasts more than one drink",
+              "Reusable sleeves in thicker board",
+              "Order once per staff intake"
+            ]
+          ]
+        }
+      },
+      {
+        "title": "Daily Counter Service",
+        "body": "At a busy counter, staff should never have to think about the sleeve. Disposable sleeves ship folded flat, open with a squeeze and slide onto a cup in one motion, which removes the need to double-cup fresh drinks. Size them for the cup you sell most; a 12 to 20 oz sleeve often covers three cup sizes on one die line. Our [disposable sleeves for daily service](/product/disposable-coffee-sleeves/) are the standard pick for high-volume counters.",
         "bullets": [
-          "Ship flat and stack in dispensers",
-          "Apply in one motion during rush hours",
-          "Remove the need for double-cupping",
-          "Printable with your logo or left plain"
+          "Flat stacks that fit a dispenser or a drawer",
+          "One motion to apply during a rush",
+          "No second cup needed for fresh drinks",
+          "Plain or printed with your logo"
         ]
       },
       {
         "title": "Events, Catering and Pop-Ups",
-        "body": "Event service compresses pickup into short windows, and drinks often travel on trays or across a venue before anyone takes a sip. Sleeves that keep their shape and stay in place make those handoffs smoother. Beverage sleeves cover coffee, tea and cocoa across cup sizes from 8 oz to 24 oz, and can be printed with an event name, a sponsor logo or a schedule note. For catering trays, a sleeve with a firm grip helps staff hand off several drinks at once without squeezing the cups. Because standard production takes 7-10 business days after proof approval, order event sleeves with time to spare, and call us first if your date is tight. Our [beverage sleeves for events](/product/beverage-sleeves/) suit mixed drink menus."
+        "body": "Event service squeezes pickup into short windows, and drinks often cross a room on a tray before anyone sips. A firmer sleeve, often corrugated, helps staff carry several cups without squeezing them. Beverage sleeves cover coffee, tea and cocoa in cups from 8 oz to 24 oz, and can carry an event name, a sponsor logo or a schedule note. Standard production is 7-10 business days after proof approval, so call us first if your date is close. Our [beverage sleeves for events](/product/beverage-sleeves/) suit mixed drink menus."
       },
       {
         "title": "Promotions and Giveaways",
-        "body": "Every sleeve that leaves your counter carries your message into offices, cars and streets. That makes a printed sleeve a low-cost way to promote a new drink, a seasonal offer, a loyalty program or an online ordering link. A QR code, a short tagline or a web address fits on the front panel without crowding the logo. Hot beverage sleeves stay clear of the rim so lids fit smoothly, and they come in matte, gloss or spot UV finishes so the message stands out under store lighting. Our [hot beverage sleeves for promotions](/product/hot-beverage-sleeves/) give you a clean, readable print area.",
-        "bullets": [
-          "Launch a new or limited-time drink",
-          "Add a QR code for ordering or reviews",
-          "Show a sponsor or partner logo",
-          "Run a seasonal offer across every cup"
+        "body": "Every sleeve leaves your counter and spends ten or twenty minutes in someone's hand, in an office or a car. That makes it a cheap way to show a new drink, a loyalty program or an ordering link. Keep it to one message beside the logo; a crowded sleeve gets read by nobody. Our [hot beverage sleeves for promotions](/product/hot-beverage-sleeves/) leave a clean print area that stays clear of the rim and lid.",
+        "steps": [
+          "Pick one message: a drink, an offer or a QR code.",
+          "Place it on the face away from the seam, high enough that fingers do not cover it.",
+          "Use white board if the message includes small text or a code.",
+          "Order enough for the whole campaign so the sleeve does not change midway."
         ]
       },
       {
         "title": "Offices and Repeat Use",
-        "body": "Office pantries and commuters often want a sleeve that lasts longer than a single drink. Reusable sleeves use thicker or layered board, with an optional water-resistant coating, so they hold their shape and grip through repeated handling. They can carry a logo or a minimal pattern so people recognize their own sleeve and keep using it. Our [reusable sleeves for offices](/product/reusable-coffee-sleeves/) suit workplaces that want to cut down on single-use sleeves. They are made in multiple sizes to fit common cup diameters, and with care they stay in use far longer than a single-use sleeve. For best results, keep them dry and store them flat between uses."
+        "body": "Office pantries and commuters often want a sleeve that lasts more than one drink. Reusable sleeves use thicker or layered board, with an optional water-resistant coating, so they keep their shape after repeated handling. A logo or a simple pattern helps people recognize their own sleeve and keep it. Our [reusable sleeves for offices](/product/reusable-coffee-sleeves/) are made to fit common cup diameters; keep them dry and store them flat between uses."
       }
     ],
     "faqs": [
       {
         "q": "Which sleeves suit a busy cafe counter best?",
-        "a": "Disposable or hot coffee sleeves sized to your most common cups. They ship flat, stack in dispensers and slide on in one motion, so staff can sleeve and serve without slowing the line."
+        "a": "Disposable or hot coffee sleeves sized to the cup you sell most. They ship flat, stack in a dispenser and go on in one motion, so the line keeps moving."
       },
       {
         "q": "How far ahead should I order sleeves for an event?",
-        "a": "Allow time for design and proof approval, then 7-10 business days for standard production and typically 3-7 business days for shipping within the USA. If your date is close, call us before you order and we will tell you whether it can be met."
+        "a": "Allow time for the proof, then 7-10 business days for production and 3-7 business days for shipping within the USA. If your date is close, call before you order and we will tell you whether it can be met."
       },
       {
         "q": "Can a sleeve carry a promotion or QR code?",
-        "a": "Yes. A QR code, web address, offer or short tagline can be printed on the front panel next to your logo. High contrast and a clear margin around the code help it scan reliably."
+        "a": "Yes. A QR code, web address, offer or short line can go on the front panel next to your logo. Use white board and leave a clear margin around a code so it scans reliably."
       },
       {
-        "q": "Do event sleeves work for tea and hot chocolate too?",
-        "a": "Yes. Beverage and hot beverage sleeves are made for any hot drink served in a paper cup, including tea, hot chocolate and specialty coffee."
+        "q": "Do event sleeves work for tea and hot chocolate?",
+        "a": "Yes. Beverage and hot beverage sleeves are made for any hot drink in a paper cup, including tea, hot chocolate and specialty coffee."
       },
       {
         "q": "How do disposable and reusable sleeves differ?",
-        "a": "Disposable sleeves are made for a single drink and are quick to apply at busy counters. Reusable sleeves use thicker or layered board, with an optional water-resistant coating, so they hold shape and grip over repeated use."
+        "a": "Disposable sleeves are made for one drink and are quick to apply. Reusable sleeves use thicker or layered board, with an optional water-resistant coating, so they hold shape over repeated use."
       },
       {
         "q": "Can I order 100 sleeves for a single event?",
-        "a": "Yes. Printed sleeve orders start at 100 pieces, which suits a single event, a pop-up or a short menu trial."
+        "a": "Yes. Printed orders start at 100 pieces, which covers a single event, a pop-up or a short menu trial."
       },
       {
-        "q": "Can sleeves stop the need to double-cup hot drinks?",
-        "a": "Yes. A sleeve adds an insulating grip layer around the cup, which gives the same hand comfort as a second cup while using less material and taking less time at the counter."
+        "q": "Can sleeves replace double-cupping?",
+        "a": "Yes. A sleeve adds an insulating layer where the hand holds the cup, giving the same comfort as a second cup with less material and less time at the counter."
+      },
+      {
+        "q": "Which board is best for catering trays?",
+        "a": "Corrugated, if drinks are carried far or served very hot. Its flute adds stiffness and an air gap, and it stays in place when several cups are lifted together."
+      },
+      {
+        "q": "How should reusable office sleeves be cared for?",
+        "a": "Keep them dry and store them flat between uses. Wipe spills off quickly; board that soaks through loses its shape at the glue seam."
+      },
+      {
+        "q": "What promotions work well on a printed sleeve?",
+        "a": "A new drink, a seasonal offer, a loyalty program or an online ordering link. Print one clear message beside the logo and choose matte, gloss or spot UV so it stands out under store lighting."
       }
     ]
   },
   "cup-sleeves": {
     "metaTitle": "Cup Sleeves Wholesale: Custom Printed for 8 oz to 20 oz Cups",
     "metaDescription": "Buy cup sleeves wholesale for 8 oz to 20 oz hot cups: custom printed, white, branded and seasonal sleeves, plus cups with lids. From 100 pieces, free design.",
-    "blurb": "Cup sleeves are paperboard wraps that slide onto hot cups to protect hands and give your brand a printed panel, and this group covers our full wholesale range. It includes custom and branded cup sleeves, white sleeves for sharp color, 8oz sleeves for short drinks, sleeves for any hot drink, Christmas designs, and complete cups with sleeves and lids. Every design starts from {unit}, with a minimum order of 100 and up to 5,000 sleeves, with free US shipping.",
+    "blurb": "Cup sleeves are die-cut paperboard bands that wrap the middle of a hot cup, where the hand holds it. This group is organized around the cup itself: sleeves cut for 8 oz cups, sleeves for the 12 to 20 oz family, white and custom-printed cup sleeves, Solo cup sleeves, Christmas runs, and full sets of cups with sleeves and lids. Every design starts from {unit}, with a minimum order of 100 and up to 5,000 sleeves, with free US shipping.",
     "sections": [
+      {
+        "title": "Cup Sizes and Typical Sleeve Dimensions",
+        "body": "A sleeve is cut as a flat arc, a slice of a cone, so it can only follow one taper. That is why the ounce number on the cup is a poor guide. Read the table as a rough map of US paper hot cups, not a spec: your proof is drawn from the cups you actually stock, and those can differ by brand.",
+        "table": {
+          "head": [
+            "Cup",
+            "Typical rim",
+            "Typical sleeve height",
+            "Usually shares a sleeve with"
+          ],
+          "rows": [
+            [
+              "8 oz",
+              "80 mm (3.1 in)",
+              "2.1 to 2.3 in",
+              "Nothing; it needs its own"
+            ],
+            [
+              "10 oz",
+              "90 mm (3.5 in)",
+              "2.3 to 2.5 in",
+              "Sometimes 12 oz; check, the cup is short"
+            ],
+            [
+              "12 oz",
+              "90 mm (3.5 in)",
+              "2.5 to 2.75 in",
+              "16 oz and 20 oz"
+            ],
+            [
+              "16 oz",
+              "90 mm (3.5 in)",
+              "about 2.75 in",
+              "12 oz and 20 oz"
+            ],
+            [
+              "20 oz",
+              "90 mm (3.5 in)",
+              "2.75 to 3 in",
+              "12 oz and 16 oz"
+            ]
+          ]
+        }
+      },
+      {
+        "title": "Measuring a Cup for a Custom Sleeve",
+        "body": "If your cups are not standard, or you have switched cup supplier, measure before you order. It takes a ruler and two minutes per size. Our [custom cup sleeves](/product/custom-cup-sleeves/) are cut from these numbers when a stock die line will not sit right.",
+        "steps": [
+          "Measure the outside diameter of the rim, edge to edge across the mouth.",
+          "Measure the diameter of the base where the cup sits on the table.",
+          "Measure the height from the table to the rim.",
+          "Note the cup brand and size, and send all three numbers with your order."
+        ]
+      },
       {
         "title": "Wholesale Pricing and Quantities",
         "body": "Cup sleeves wholesale pricing is one clear figure: every design starts from {unit}, with free shipping in the US, and you can order it straight from the product page. The minimum order (MOQ) is 100 sleeves, going up in steps of 100, so cafes, chains and event teams can order for a single trial or for months of supply. For runs above 5,000 units or special finishes, [request a wholesale quote](/get-quote/) and our team replies within 24 hours.",
         "bullets": [
-          "Orders from 100 pieces",
-          "Lower per-sleeve cost on larger runs",
-          "Free design help with every order",
-          "Quotes returned within 24 hours"
+          "100 to 5,000 sleeves on the product page",
+          "Over 5,000, embossing or custom die cuts on a custom quote",
+          "Free design help and a digital proof on every order",
+          "Production 7-10 business days after proof approval"
         ]
       },
       {
-        "title": "Custom and Branded Cup Sleeves",
-        "body": "Custom cup sleeves can be made in different tapers, heights and thicknesses to match the cups you already use. Options include wrap-around, die-cut and locked sleeve shapes, plus details such as finger notches, locking tabs and cut windows. Branded cup sleeves keep your logo visible during takeaway, delivery and event service, and they improve grip when cups get damp from condensation on cold drinks. Choose kraft, white or recycled paperboard, and finish with matte, gloss or spot UV. Our [custom cup sleeves](/product/custom-cup-sleeves/) are the most flexible option when your cups are an unusual shape. Our designers set up the artwork for free and send a digital proof before printing."
+        "title": "White, Printed and Branded Cup Sleeves",
+        "body": "On a cup sleeve the printable face is small, roughly a 2.5 inch band on a 12 oz cup, and the hand covers part of it. Put the logo on the panel opposite the glue seam and keep text above the lower third. White board is the safest base for small type, a QR code or a photo; our [white cup sleeves](/product/white-cup-sleeves/) are cut for that job. Kraft suits a one- or two-color logo in a dark ink. Branded sleeves for several locations should share one approved file so every store's cups match."
       },
       {
-        "title": "Sleeves Matched to Your Cups",
-        "body": "A sleeve only works if it fits. We match each sleeve to the top diameter, taper and height of your cups so it sits snug without pinching, twisting or sliding down. Our 8oz cup sleeves suit short espresso drinks, while hot cup sleeves and sleeves for hot drinks cover everyday 12 oz to 20 oz service. Sleeves for hot drinks work just as well for tea and hot chocolate as for coffee. One design can be adapted across several sizes so your whole menu carries the same look. If you want bright, crisp branding, our [white cup sleeves](/product/white-cup-sleeves/) show logos and colors clearly under cafe lighting.",
-        "bullets": [
-          "8 oz sleeves for short drinks",
-          "12 oz to 20 oz sleeves for everyday service",
-          "One design adapted across every size",
-          "Custom die lines for specialty cups"
-        ]
-      },
-      {
-        "title": "Cups, Lids and Sleeves Together",
-        "body": "If you would rather source the whole drink setup at once, we also supply paper hot cups with matching sleeves and lids. The cups come in single-wall and double-wall paperboard, the sleeve uses a die-cut fit with a locking notch, and the lid sits firmly on the rim to reduce leaks during carry. Ordering all three together keeps sizes consistent and saves matching parts from different suppliers. It also makes reorders simpler, because a single quote covers the cup, the lid and the sleeve. For winter menus, Christmas cup sleeves add festive artwork to the same setup. See our [cups with sleeves and lids](/product/coffee-cups-with-sleeves-and-lids/) for the complete package."
+        "title": "Cups, Lids and Sleeves as One Order",
+        "body": "Buying cups from one supplier and sleeves from another is the usual cause of a sleeve that rides too high or slips. Ordering the set together removes that risk because the sleeve is cut for the cup in the box. Our [cups with sleeves and lids](/product/coffee-cups-with-sleeves-and-lids/) pair single-wall or double-wall paper hot cups with a die-cut sleeve and a lid that snaps onto the rim. Solo cup sleeves and hot cup sleeves in this group are also sized for widely used cup lines, and Christmas cup sleeves reuse the same fit with seasonal artwork."
       }
     ],
     "faqs": [
@@ -296,28 +582,40 @@
         "a": "Every design starts from {unit}, with free US shipping, minimum order 100 sleeves, ordered from the product page. For very large runs or special finishes, request a free quote."
       },
       {
+        "q": "What quantity range can a wholesale cup sleeve order cover?",
+        "a": "The minimum order (MOQ) is 100 sleeves, and orders go up in steps of 100 to 5,000 sleeves, all starting from {unit}, straight from the product page. That range suits a single trial or event as well as months of supply for a chain. Runs over 5,000 sleeves are priced on a quote."
+      },
+      {
+        "q": "Will one sleeve fit my 12 oz, 16 oz and 20 oz cups?",
+        "a": "Often, yes. Many cup lines use the same 90 mm rim for those three sizes, and a sleeve that rides on the shared part of the taper fits all of them. Send your cup brand or measurements and we confirm on the proof."
+      },
+      {
+        "q": "Why does a 12 oz sleeve slide down an 8 oz cup?",
+        "a": "The 8 oz cup usually has an 80 mm rim, about 10 mm narrower than the 12 oz cup. A sleeve cut for the wider cup has nothing to grip and drops toward the base."
+      },
+      {
+        "q": "Do 10 oz cups need their own sleeve?",
+        "a": "Check before you assume. A 10 oz cup often shares the 90 mm lid with the 12 oz cup but is shorter, so a 12 oz sleeve can sit too close to the base. A shorter sleeve height usually fixes it."
+      },
+      {
         "q": "What details do you need for a wholesale quote?",
-        "a": "Your estimated quantity, preferred material, cup size or measurements, print colors and any deadline. If you have artwork, you can upload it with the request. Our team replies within 24 hours."
+        "a": "Your estimated quantity, the board you prefer, cup size or measurements, print colors and any deadline. Upload artwork if you have it. Our team replies within 24 hours."
+      },
+      {
+        "q": "Can a sleeve carry a QR code?",
+        "a": "Yes. Put it on white board if you can, keep it at least 0.8 inch square with a clear white margin, and place it away from the glue seam so the code is not split by the overlap."
       },
       {
         "q": "Do cup sleeves work on cold drinks?",
-        "a": "Yes. Cup sleeves are most common on hot cups, but branded cup sleeves can also improve grip on cold cups when condensation makes the surface damp."
+        "a": "They can. Cold cups sweat, and a sleeve gives a drier grip. Plain kraft softens when wet, so for iced drinks a coated white board holds up longer."
       },
       {
         "q": "Can I buy cups and lids with matching sleeves?",
-        "a": "Yes. Our cups with sleeves and lids package pairs single-wall or double-wall paper hot cups with a die-cut sleeve and a lid that sits firmly on the rim."
-      },
-      {
-        "q": "Can sleeves be made for cups with an unusual taper?",
-        "a": "Yes. Custom cup sleeves can be cut to match the taper, height and diameter of specialty cups. Send the top and bottom diameter and the cup height so the die line fits snugly."
-      },
-      {
-        "q": "How many sleeves should a busy cafe keep in stock?",
-        "a": "Base your order on average weekly hot drink sales, then add extra cartons for busy seasons. Sleeves ship flat and stack neatly, so a larger order stores easily behind the counter."
+        "a": "Yes. The cups with sleeves and lids listing pairs single-wall or double-wall paper hot cups with a die-cut sleeve and a lid that snaps onto the rim, so sizes match from the start."
       },
       {
         "q": "How long does a wholesale order take to arrive?",
-        "a": "Standard production takes 7-10 business days after you approve your proof, and shipping within the USA typically takes another 3-7 business days. If you have a fixed date, tell us before you order."
+        "a": "Sleeves are made in 7-10 business days from proof approval, then spend 3-7 business days in transit with tracking. Tell us a fixed date before you order."
       }
     ]
   },
