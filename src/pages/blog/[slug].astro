@@ -11,7 +11,7 @@ export function getStaticPaths() {
 
 const { post } = Astro.props;
 const { Content } = post;
-const faqs = extraFaqs(post.slug);
+const faqs = post.faqs?.length ? post.faqs : extraFaqs(post.slug);
 
 const published = new Date(post.date + 'T12:00:00Z').toLocaleDateString('en-US', {
   year: 'numeric',
@@ -64,7 +64,7 @@ const published = new Date(post.date + 'T12:00:00Z').toLocaleDateString('en-US',
   .post-crumbs { font-size: .82rem; color: #8a7563; margin: 0 0 10px; }
   .post-crumbs a { color: inherit; }
   .post-date { font-size: .82rem; color: #8a7563; margin: 0 0 14px; }
-  .post-hero { width: 100%; height: auto; border-radius: 10px; }
+  .post-hero { width: 100%; height: auto; aspect-ratio: 16 / 9; object-fit: cover; border-radius: 10px; }
   .post-body { margin-top: 26px; }
   .post-body :global(h1) { font-size: 1.85rem; line-height: 1.25; margin: 0 0 14px; }
   .post-body :global(h2) { font-size: 1.3rem; margin: 30px 0 10px; }
@@ -73,4 +73,7 @@ const published = new Date(post.date + 'T12:00:00Z').toLocaleDateString('en-US',
   .post-body :global(ul), .post-body :global(ol) { margin: 0 0 14px; padding-left: 22px; }
   .post-body :global(li) { margin-bottom: 6px; line-height: 1.65; }
   .post-body :global(a) { color: #8a5a2b; text-decoration: underline; }
+  .post-body :global(table) { display: block; max-width: 100%; overflow-x: auto; border-collapse: collapse; margin: 0 0 18px; font-size: .95rem; }
+  .post-body :global(th), .post-body :global(td) { border: 1px solid #e5ddd0; padding: 9px 12px; text-align: left; vertical-align: top; line-height: 1.5; }
+  .post-body :global(th) { background: #f6efe6; color: #2c1810; }
 </style>

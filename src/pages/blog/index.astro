@@ -73,7 +73,7 @@ const fmt = (iso: string) =>
   .blog-lead { color: #6b5d4b; max-width: 640px; margin: 8px 0 28px; }
   .blog-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 320px), 1fr)); gap: 26px; }
   .blog-card { border: 1px solid #e5ddd0; border-radius: 10px; overflow: hidden; background: #fff; }
-  .blog-card img { display: block; width: 100%; height: auto; }
+  .blog-card img { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; object-fit: cover; }
   .blog-card-body { padding: 16px 18px 20px; }
   .blog-date { font-size: .8rem; color: #8a7563; margin: 0 0 6px; }
   .blog-card-body h2 { font-size: 1.08rem; line-height: 1.35; margin: 0 0 8px; }

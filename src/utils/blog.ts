@@ -1,6 +1,8 @@
 /**
  * Blog post loader. Posts are markdown files in src/data/blog/; the filename
  * (minus .md) is the slug. Sorted newest first for the listing and sitemap.
+ * A post may carry its own `faqs` (q/a pairs) in the frontmatter; posts without
+ * them read theirs from src/data/faqs-extra.json by slug.
  */
 
 export interface BlogPostModule {
@@ -13,6 +15,7 @@ export interface BlogPostModule {
     imageAlt: string;
     imageWidth: number;
     imageHeight: number;
+    faqs?: { q: string; a: string }[];
   };
   Content: any;
 }
